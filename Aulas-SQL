@@ -6,3 +6,43 @@ Vamos voltar o estudo para o setor veterinario.
 
 No meu caso, sou médico veterinario e com auxilio da IA iremos organizar o aprendizado,
 para que possamos aplicar isso de forma mais real e pratica possivel. 
+
+
+1. Primeiro, entenda o que você tem
+Um site que armazena informações de pacientes normalmente utiliza um banco de dados para guardar informações organizadas em tabelas.
+
+Por exemplo:
+Exemplo ilustrativo de um banco de dados veterinário
+Banco de dados: Clínica Veterinária
+
+
+Tabela: pacientes
+
+ID	Nome	Espécie
+1	  Bob	  Canina
+2	  Luna	Felina
+3	  Thor	Canina
+
+
+Tabela: consultas
+
+ID	Paciente	Data
+1	Bob	10/11
+2	Luna	12/11
+
+Com SQL, poderemos fazer perguntas ao banco de dados, como:
+- Quantos pacientes estão cadastrados?
+- Quantos são cães e quantos são gatos?
+- Quais pacientes realizaram consultas em determinado período?
+- Quantas consultas foram realizadas no mês?
+
+2. Vamos descobrir como acessar seu banco
+Quero começar com uma pergunta:
+
+Qual é o nome do site ou sistema que sua empresa utiliza para gerenciar os pacientes?
+
+Se você souber o endereço do site, pode me passar também (somente o endereço público, sem login ou senha).
+
+A partir disso, podemos investigar como o sistema funciona e descobrir se você tem acesso ao banco de dados por MySQL, PostgreSQL ou outra tecnologia.
+
+Vamos aprender SQL utilizando seu ambiente real, mas começando sempre com consultas seguras, sem alterar ou excluir informações. 💻
