@@ -46,3 +46,33 @@ Se você souber o endereço do site, pode me passar também (somente o endereço
 A partir disso, podemos investigar como o sistema funciona e descobrir se você tem acesso ao banco de dados por MySQL, PostgreSQL ou outra tecnologia.
 
 Vamos aprender SQL utilizando seu ambiente real, mas começando sempre com consultas seguras, sem alterar ou excluir informações. 💻
+
+
+Aula 1 — O que é SQL?
+SQL é uma linguagem utilizada para consultar, organizar e manipular dados armazenados em bancos de dados.
+
+Imagine que temos uma tabela chamada pacientes:
+id	nome	especie	idade
+1	Thor	Cão	5
+2	Mimi	Gato	3
+3	Bob	Cão	8
+4	Luna	Gato	2
+5	Mel	Cão	4
+
+Cada linha representa um paciente, e cada coluna representa uma informação sobre ele.
+Nosso primeiro comando: SELECT
+O comando SELECT serve para consultar informações.
+SELECT * FROM pacientes;
+
+
+Vamos entender:
+- SELECT: quero consultar dados.
+- *: quero todas as colunas.
+- FROM pacientes: quero consultar a tabela pacientes.
+Se quisermos visualizar apenas os nomes:
+SELECT nome FROM pacientes;
+
+
+E se quisermos visualizar o nome e a espécie:
+SELECT nome, especie
+FROM pacientes;
